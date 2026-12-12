@@ -1,12 +1,4 @@
 package Classes;
-class Students {
-    String name;
-    int marks;
-
-    void display() {
-        System.out.println(name + " got " + marks + " Marks");
-    }
-}
 
 public class ClassObject {
     public static void main(String[] args) {
