@@ -8,7 +8,7 @@ public class RemovePurchasedItems {
         List<String> items = new ArrayList<>();
 
         int n  = scan.nextInt();
-        System.out.println("Enter your items to the cart : ");
+        System.out.println("Enter your items to the cart to Store: ");
 
         for (int i = 0;i<n;i++) {
             items.add(scan.next());
