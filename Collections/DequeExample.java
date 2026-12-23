@@ -1,3 +1,4 @@
+
 package Collections;
 
 import java.util.*;
@@ -7,21 +8,22 @@ public class DequeExample {
 
         Deque<Integer> dq = new ArrayDeque<>();
 
-        // Add elements at both ends
+        // Add elements
         dq.addFirst(10);
         dq.addLast(20);
-        dq.addFirst(5);
-        dq.addLast(30);
 
         System.out.println("Deque: " + dq);
 
-        // Delete from front
-        System.out.println("Deleted First: " + dq.removeFirst());
+        // Offer elements
+        System.out.println("Offer First: " + dq.offerFirst(5));
+        System.out.println("Offer Last: " + dq.offerLast(30));
 
-        // Delete from rear
+        System.out.println("After Offer: " + dq);
+
+        // Delete elements
+        System.out.println("Deleted First: " + dq.removeFirst());
         System.out.println("Deleted Last: " + dq.removeLast());
 
         System.out.println("Final Deque: " + dq);
     }
 }
-
