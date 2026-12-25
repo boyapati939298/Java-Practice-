@@ -12,8 +12,11 @@ public class LibraryBook {
 
         // Add books to the borrowed list, prevent duplicates
         for (int i = 0; i < books; i++) {
+            //scan the next input
             String title = scan.next();
+            //store.contains() checks if the specified element is present in this list
             if (!store.contains(title)) {
+                //store.add() adds the specified element to the end of this list
                 store.add(title);
             }
         }
@@ -23,7 +26,9 @@ public class LibraryBook {
 
         // Remove returned books from the borrowed list
         for (int i = 0; i < returnBooks; i++) {
+            //scan the next input
             String title = scan.next();
+            //store.remove() removes the first occurrence of the specified element from this list, if it is present.
             store.remove(title);
         }
 
