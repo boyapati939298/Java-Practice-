@@ -27,3 +27,7 @@ public class SecondLargestDigitInString {
         System.out.println(second);
     }
 }
+
+
+Example: abc597pkl
+    OP: 9
